@@ -43,7 +43,7 @@
 
 ## 2. Результат работы программы
 
-<img width="1098" height="220" alt="image" src="https://github.com/user-attachments/assets/f25218d7-bb92-4b0b-ae6a-0e8198cc80cc" />
+<img width="1115" height="68" alt="image" src="https://github.com/user-attachments/assets/b450f903-c3b0-4450-86c7-a18c9f727d91" />
 
 ## 3. Информация о разработчике
 
