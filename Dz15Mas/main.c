@@ -6,12 +6,8 @@
 
 int main(void)
 {
-#ifdef _WIN32
     setlocale(LC_ALL, ".UTF8");
     system("chcp 65001 > nul");
-#else
-    setlocale(LC_ALL, "");
-#endif
 
     char str[1000];
     wchar_t text[1000];
@@ -25,7 +21,7 @@ int main(void)
         return 1;
     }
 
-    printf("Количество слов: %d\n", count_words(text));
+    printf("Количество слов, начинающихся с последней буквы первого слова %d\n", count_words(text));
 
     return 0;
 }
